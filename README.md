@@ -87,6 +87,6 @@ loan-application-react/
 
 ## 👩‍💻 Author
 
-**Heba Hesham**  
-- Portfolio / GitHub: Ready for deployment
-- Built with React 19 & Vite
+**Heba Afouri**  
+- GitHub: [@heba-afouri](https://github.com/heba-afouri)
+- Project: LoanFlow (Loan Application Portal)

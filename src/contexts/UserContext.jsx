@@ -1,7 +1,7 @@
 import { createContext } from "react";
 
 export const UserContext = createContext({
-  name: "Heba Hesham",
-  email: "heba.hesham@example.com",
+  name: "Heba Afouri",
+  email: "heba.afourii@gmail.com",
   role: "Verified Applicant",
 });

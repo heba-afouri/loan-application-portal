@@ -6,8 +6,8 @@ import "./App.css";
 
 function App() {
   const [currentUser] = useState({
-    name: "Heba Hesham",
-    email: "heba.hesham@example.com",
+    name: "Heba Afouri",
+    email: "heba.afourii@gmail.com",
     role: "Verified Applicant",
   });
 
@@ -55,7 +55,7 @@ function App() {
 
         <footer className="footer">
           <div className="footer-content">
-            <p>&copy; {new Date().getFullYear()} LoanFlow Portal &bull; Developed by Heba Hesham</p>
+            <p>&copy; {new Date().getFullYear()} LoanFlow Portal &bull; Developed by Heba Afouri</p>
             <div className="footer-tags">
               <span>React 19</span>
               <span>&bull;</span>

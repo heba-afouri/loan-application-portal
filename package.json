@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "An interactive, accessible Loan Request Portal built with React 19, Context API, Vite, and modern CSS.",
-  "author": "Heba Hesham",
+  "author": "Heba Afouri",
   "license": "MIT",
   "type": "module",
   "scripts": {
