@@ -1,92 +1,30 @@
-# 💳 LoanFlow — Modern Loan Application Portal
+# LoanFlow
 
-A high-performance, interactive Loan Application Portal built with **React 19**, **Vite**, and **React Context API**. Designed with a modern FinTech aesthetic, comprehensive form validation, and accessible modal feedback.
+[Open the demo](https://heba-afouri.github.io/loan-application-portal/) · [Explore the React source](src/)
 
-![React 19](https://img.shields.io/badge/React-19.3-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-8.3-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Context API](https://img.shields.io/badge/State-Context_API-blueviolet?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-emerald?style=flat-square)
+A React 19 form that checks applicant details and presents feedback in a dialog. This is a UI exercise. Use fictional data only. No credit decision is made.
 
----
+## Try the boundaries
 
-## 🌟 Key Features
+| Field | Accepted input | Cases to compare |
+| --- | --- | --- |
+| Full name | At least two characters | A and Alex |
+| Age | 18 through 100 | 17, 18, 100 and 101 |
+| Phone | 10 to 12 digits | Nine digits and ten digits |
 
-- **⚡ Reactive Form Management**: Controlled form inputs with smooth state updates and validation.
-- **🛡️ Comprehensive Validation**:
-  - **Full Name**: Verified for non-empty input (min 2 characters).
-  - **Applicant Age**: Strictly constrained between 18 and 100 years.
-  - **Phone Number**: Validates 10 to 12 digit standard phone formats.
-  - **Smart Submission**: Submit button automatically activates only when required fields are completed.
-- **🌐 Global State Architecture**: Leverages React's **Context API** (`UserContext`) to provide seamless session and profile data across components without prop drilling.
-- **✨ Accessible Animated Modal**:
-  - Displays instant visual feedback (Success summary or detailed error message).
-  - Supports dismissal via click-outside, close button, or the `Escape` key.
-- **🎨 Glassmorphism FinTech UI**: Custom dark-mode design with glowing focus accents, custom select menus, and styled toggles.
+Leave a required field empty to check the disabled submit state. Then complete the form and compare the feedback for valid and invalid values.
 
----
+## Implementation
 
-## 🏗️ Project Architecture
+React controls the form inputs. UserContext shares profile information across components, while a modal presents the result of validation. Vite builds the static demo for GitHub Pages.
 
-```plaintext
-loan-application-react/
-├── public/
-│   ├── favicon.svg
-│   └── icons.svg
-├── src/
-│   ├── assets/
-│   ├── components/
-│   │   ├── InputField.jsx     # Reusable custom input with icons & validation hints
-│   │   ├── LoanForm.jsx       # Core loan application form logic & state
-│   │   ├── Modal.jsx          # Accessible feedback modal dialog
-│   │   └── Navbar.jsx         # Header featuring logged-in user context
-│   ├── contexts/
-│   │   ├── LoanFormContext.jsx
-│   │   └── UserContext.jsx    # User session data provider
-│   ├── App.jsx                # Main application layout & providers
-│   ├── App.css                # Polished component styling & animations
-│   ├── index.css              # Global tokens & typography
-│   └── main.jsx               # Application entry point
-├── package.json
-├── vite.config.js
-└── README.md
-```
+## Run locally
 
----
+Use Node.js 22 and npm from the repository root.
 
-## 🚀 Getting Started
+~~~sh
+npm ci
+npm run dev
+~~~
 
-### Prerequisites
-
-- Node.js (version 18 or higher recommended)
-- npm or pnpm
-
-### Installation
-
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/loan-application-portal.git
-   cd loan-application-portal
-   ```
-
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-
-3. **Start the development server**:
-   ```bash
-   npm run dev
-   ```
-
-4. **Build for production**:
-   ```bash
-   npm run build
-   ```
-
----
-
-## 👩‍💻 Author
-
-**Heba Afouri**  
-- GitHub: [@heba-afouri](https://github.com/heba-afouri)
-- Project: LoanFlow (Loan Application Portal)
+Built by [Heba Afouri](https://github.com/heba-afouri).
